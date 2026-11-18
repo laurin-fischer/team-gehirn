@@ -1,20 +1,54 @@
 {
   "figma_file_key": "NpRSQ1rdXPvYjjxzDiTjBC",
   "mapping_hint": "Jedes Feature ist in Figma eine eigene Section. Der Workflow prüft nur die Frames innerhalb der Section mit dem Namen in 'figma_section'.",
-  "status_scoring": { "erfuellt": 1, "teilweise": 0.5, "offen": 0 },
+  "status_scoring": {
+    "erfuellt": 1,
+    "teilweise": 0.5,
+    "offen": 0
+  },
   "features": [
     {
       "feature": "Nachzahlung frühzeitig erkennen",
       "figma_section": "Feature: Nachzahlung frühzeitig erkennen",
+      "prioritaet": {
+        "UI/UX": 1,
+        "CX": 1,
+        "PM": 2,
+        "DA": 2,
+        "RE": 2,
+        "BA": 1,
+        "QA": 3,
+        "DEV": 3
+      },
       "source": "Customer Experience",
       "job_to_be_done": "Ich möchte meine Kosten im Blick behalten, damit mich am Jahresende keine Nachzahlung überrascht.",
       "goal": "Kund:innen erkennen früh, dass eine Nachzahlung droht, verstehen den Grund und können direkt gegensteuern.",
       "criteria": [
-        { "id": "AC1", "text": "Auf der Übersicht erscheint ein gut sichtbarer Hinweis, wenn die Prognose eine Nachzahlung erwarten lässt.", "weight": 2 },
-        { "id": "AC2", "text": "Ein Detailscreen zeigt die erwartete Nachzahlung als Betrag und erklärt den Grund (z. B. gestiegener Verbrauch).", "weight": 2 },
-        { "id": "AC3", "text": "Von dort führt ein direkter Weg zur Abschlagsanpassung, inklusive eines konkret empfohlenen neuen Abschlags.", "weight": 2 },
-        { "id": "AC4", "text": "Nutzer:innen können eine Erinnerung oder Benachrichtigung für künftige Nachzahlungs-Warnungen einstellen.", "weight": 1 },
-        { "id": "AC5", "text": "Alle Texte sind ohne Fachbegriffe verständlich (kein Energie- oder Buchhaltungsjargon).", "weight": 1 }
+        {
+          "id": "AC1",
+          "text": "Auf der Übersicht erscheint ein gut sichtbarer Hinweis, wenn die Prognose eine Nachzahlung erwarten lässt.",
+          "weight": 2
+        },
+        {
+          "id": "AC2",
+          "text": "Ein Detailscreen zeigt die erwartete Nachzahlung als Betrag und erklärt den Grund (z. B. gestiegener Verbrauch).",
+          "weight": 2
+        },
+        {
+          "id": "AC3",
+          "text": "Von dort führt ein direkter Weg zur Abschlagsanpassung, inklusive eines konkret empfohlenen neuen Abschlags.",
+          "weight": 2
+        },
+        {
+          "id": "AC4",
+          "text": "Nutzer:innen können eine Erinnerung oder Benachrichtigung für künftige Nachzahlungs-Warnungen einstellen.",
+          "weight": 1
+        },
+        {
+          "id": "AC5",
+          "text": "Alle Texte sind ohne Fachbegriffe verständlich (kein Energie- oder Buchhaltungsjargon).",
+          "weight": 1
+        }
       ],
       "_test_expected": {
         "AC1": "erfuellt – NZ-01, Karte 'Nachzahlungs-Hinweis'",
@@ -28,15 +62,45 @@
     {
       "feature": "Umzug – Vertrag mitnehmen",
       "figma_section": "Feature: Umzug – Vertrag mitnehmen",
+      "prioritaet": {
+        "UI/UX": 2,
+        "CX": 2,
+        "PM": 1,
+        "DA": 3,
+        "RE": 1,
+        "BA": 2,
+        "QA": 2,
+        "DEV": 2
+      },
       "source": "Customer Experience",
       "job_to_be_done": "Ich ziehe um und möchte meinen Stromvertrag ohne Aufwand ins neue Zuhause mitnehmen.",
       "goal": "Mehr Kund:innen nehmen ihren Vertrag beim Umzug mit, weil sie den Weg in der App finden und die Fristen kennen.",
       "criteria": [
-        { "id": "AC1", "text": "Im Vertragsbereich gibt es einen klar erkennbaren Einstieg 'Ich ziehe um'.", "weight": 1 },
-        { "id": "AC2", "text": "Es wird erklärt, dass der Vertrag mitgenommen werden kann und bis wann der Umzug gemeldet werden muss.", "weight": 2 },
-        { "id": "AC3", "text": "Nutzer:innen können neue Adresse und Umzugsdatum eingeben.", "weight": 2 },
-        { "id": "AC4", "text": "Der Zählerstand bei Auszug kann im Ablauf erfasst werden.", "weight": 1 },
-        { "id": "AC5", "text": "Ein Bestätigungsscreen fasst zusammen, was als Nächstes passiert.", "weight": 1 }
+        {
+          "id": "AC1",
+          "text": "Im Vertragsbereich gibt es einen klar erkennbaren Einstieg 'Ich ziehe um'.",
+          "weight": 1
+        },
+        {
+          "id": "AC2",
+          "text": "Es wird erklärt, dass der Vertrag mitgenommen werden kann und bis wann der Umzug gemeldet werden muss.",
+          "weight": 2
+        },
+        {
+          "id": "AC3",
+          "text": "Nutzer:innen können neue Adresse und Umzugsdatum eingeben.",
+          "weight": 2
+        },
+        {
+          "id": "AC4",
+          "text": "Der Zählerstand bei Auszug kann im Ablauf erfasst werden.",
+          "weight": 1
+        },
+        {
+          "id": "AC5",
+          "text": "Ein Bestätigungsscreen fasst zusammen, was als Nächstes passiert.",
+          "weight": 1
+        }
       ],
       "_test_expected": {
         "AC1": "erfuellt – UM-01, Zeile 'Ich ziehe um'",
@@ -50,15 +114,45 @@
     {
       "feature": "Zählerstand abgeben",
       "figma_section": "Feature: Zählerstand abgeben",
+      "prioritaet": {
+        "UI/UX": 3,
+        "CX": 3,
+        "PM": 3,
+        "DA": 1,
+        "RE": 3,
+        "BA": 3,
+        "QA": 1,
+        "DEV": 1
+      },
       "source": "Customer Experience",
       "job_to_be_done": "Ich möchte meinen Zählerstand schnell abgeben, um eine aktuelle Prognose zu bekommen.",
       "goal": "Kund:innen geben ihren Zählerstand einfach und fehlerfrei in der App ab (Kern-Feature der App).",
       "criteria": [
-        { "id": "AC1", "text": "Der Zähler wird mit Zählernummer und letzter Ablesung angezeigt.", "weight": 1 },
-        { "id": "AC2", "text": "Der Zählerstand kann per Kamera gescannt werden.", "weight": 2 },
-        { "id": "AC3", "text": "Alternativ ist eine manuelle Eingabe möglich, mit Hinweis auf den plausiblen Wertebereich.", "weight": 2 },
-        { "id": "AC4", "text": "Das Ablesedatum ist sichtbar und änderbar.", "weight": 1 },
-        { "id": "AC5", "text": "Vor dem Absenden wird erklärt, was nach der Übermittlung passiert.", "weight": 1 }
+        {
+          "id": "AC1",
+          "text": "Der Zähler wird mit Zählernummer und letzter Ablesung angezeigt.",
+          "weight": 1
+        },
+        {
+          "id": "AC2",
+          "text": "Der Zählerstand kann per Kamera gescannt werden.",
+          "weight": 2
+        },
+        {
+          "id": "AC3",
+          "text": "Alternativ ist eine manuelle Eingabe möglich, mit Hinweis auf den plausiblen Wertebereich.",
+          "weight": 2
+        },
+        {
+          "id": "AC4",
+          "text": "Das Ablesedatum ist sichtbar und änderbar.",
+          "weight": 1
+        },
+        {
+          "id": "AC5",
+          "text": "Vor dem Absenden wird erklärt, was nach der Übermittlung passiert.",
+          "weight": 1
+        }
       ],
       "_test_expected": {
         "AC1": "erfuellt",
@@ -69,5 +163,6 @@
         "progress_percent": 100
       }
     }
-  ]
+  ],
+  "prioritaet_hinweis": "Pro Bereich: 1 = höchste Priorität. Das Interface zeigt oben das Feature mit der kleinsten Zahl für den gewählten Bereich."
 }
